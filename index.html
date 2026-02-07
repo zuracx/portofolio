@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nama Anda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
+    
+    <!-- Navbar -->
+    <nav class="fixed w-full bg-white dark:bg-gray-800 shadow-md z-50 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 font-bold text-2xl bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
+                    Portfolio
+                </div>
+                
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-blue-500 transition">Beranda</a>
+                    <a href="#about" class="hover:text-blue-500 transition">Tentang</a>
+                    <a href="#skills" class="hover:text-blue-500 transition">Keahlian</a>
+                    <a href="#projects" class="hover:text-blue-500 transition">Proyek</a>
+                    <a href="#contact" class="hover:text-blue-500 transition">Kontak</a>
+                </div>
+                
+                <!-- Dark Mode Toggle & Mobile Menu Button -->
+                <div class="flex items-center space-x-4">
+                    <button id="themeToggle" class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:inline"></i>
+                    </button>
+                    <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg bg-gray-200 dark:bg-gray-700">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Menu Mobile -->
+            <div id="mobileMenu" class="hidden md:hidden pb-4 space-y-2">
+                <a href="#home" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded">Beranda</a>
+                <a href="#about" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded">Tentang</a>
+                <a href="#skills" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded">Keahlian</a>
+                <a href="#projects" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded">Proyek</a>
+                <a href="#contact" class="block px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded">Kontak</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="mb-8">
+                <img src="https://via.placeholder.com/150" alt="Foto Profil" class="w-32 h-32 rounded-full mx-auto border-4 border-blue-500 shadow-lg object-cover">
+            </div>
+            <h1 class="text-5xl sm:text-6xl font-bold mb-4 bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
+                Selamat Datang!
+            </h1>
+            <p class="text-xl text-gray-600 dark:text-gray-300 mb-2">Nama Anda</p>
+            <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">Full Stack Developer | Designer | Problem Solver</p>
+            <p class="max-w-2xl mx-auto text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
+                Saya adalah seorang developer berpengalaman dengan passion dalam menciptakan solusi digital yang inovatif dan user-friendly.
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#projects" class="px-8 py-3 bg-blue-500 hover:bg-blue-600 text-white rounded-lg font-semibold transition transform hover:scale-105">
+                    Lihat Proyek
+                </a>
+                <a href="#contact" class="px-8 py-3 border-2 border-blue-500 text-blue-500 hover:bg-blue-50 dark:hover:bg-gray-800 rounded-lg font-semibold transition">
+                    Hubungi Saya
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-gray-800 transition-colors duration-300">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Tentang Saya</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://via.placeholder.com/400" alt="Tentang Saya" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        Saya memiliki pengalaman lebih dari 5 tahun dalam pengembangan web dan aplikasi mobile. Saya telah bekerja dengan berbagai teknologi modern dan membantu banyak klien mencapai tujuan bisnis mereka.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        Keahlian saya mencakup frontend development, backend development, dan UI/UX design. Saya percaya pada pentingnya komunikasi yang jelas dan hasil kerja berkualitas tinggi.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-check text-green-500 text-xl"></i>
+                            <span>Pengalaman 5+ tahun</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-check text-green-500 text-xl"></i>
+                            <span>50+ Proyek Selesai</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-check text-green-500 text-xl"></i>
+                            <span>30+ Klien Puas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Keahlian</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Skill 1 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg hover:shadow-lg transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-code text-blue-500 text-2xl"></i>
+                        <h3 class="text-xl font-semibold">Frontend Development</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">HTML, CSS, JavaScript, React, Vue.js, Tailwind CSS</p>
+                    <div class="space-y-2">
+                        <div class="flex justify-between mb-1">
+                            <span>React</span>
+                            <span class="text-gray-500">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-300 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-blue-500 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skill 2 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg hover:shadow-lg transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-server text-purple-500 text-2xl"></i>
+                        <h3 class="text-xl font-semibold">Backend Development</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Node.js, Python, Express, Django, PostgreSQL, MongoDB</p>
+                    <div class="space-y-2">
+                        <div class="flex justify-between mb-1">
+                            <span>Node.js</span>
+                            <span class="text-gray-500">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-300 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-purple-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skill 3 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg hover:shadow-lg transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-palette text-pink-500 text-2xl"></i>
+                        <h3 class="text-xl font-semibold">UI/UX Design</h3>
+                    </div>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Figma, Adobe XD, Responsive Design, User Research</p>
+                    <div class="space-y-2">
+                        <div class="flex justify-between mb-1">
+                            <span>Figma</span>
+                            <span class="text-gray-500">88%</span>
+                        </div>
+                        <div class="w-full bg-gray-300 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-pink-500 h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center">Proyek Terbaru</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1 -->
+                <div class="bg-white dark:bg-gray-900 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-2">
+                    <img src="https://via.placeholder.com/300x200" alt="Proyek 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-Commerce Platform</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">Platform e-commerce dengan fitur lengkap payment gateway terintegrasi</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 rounded-full text-sm">Node.js</span>
+                        </div>
+                        <a href="#" class="inline-block text-blue-500 hover:text-blue-700 font-semibold">Lihat Detail →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="bg-white dark:bg-gray-900 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-2">
+                    <img src="https://via.placeholder.com/300x200" alt="Proyek 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Task Management App</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">Aplikasi manajemen tugas dengan kolaborasi real-time untuk tim</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-700 dark:text-purple-300 rounded-full text-sm">Vue.js</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-700 dark:text-purple-300 rounded-full text-sm">Firebase</span>
+                        </div>
+                        <a href="#" class="inline-block text-blue-500 hover:text-blue-700 font-semibold">Lihat Detail →</a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="bg-white dark:bg-gray-900 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-2">
+                    <img src="https://via.placeholder.com/300x200" alt="Proyek 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Analytics Dashboard</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">Dashboard analytics dengan visualisasi data real-time dan laporan</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 rounded-full text-sm">Next.js</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 rounded-full text-sm">Chart.js</span>
+                        </div>
+                        <a href="#" class="inline-block text-blue-500 hover:text-blue-700 font-semibold">Lihat Detail →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-4xl font-bold mb-4 text-center">Hubungi Saya</h2>
+            <p class="text-center text-gray-600 dark:text-gray-400 mb-12">Tertarik untuk berkolaborasi? Hubungi saya sekarang!</p>
+            
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <!-- Contact Info 1 -->
+                <div class="text-center p-6 bg-gray-50 dark:bg-gray-800 rounded-lg">
+                    <i class="fas fa-envelope text-blue-500 text-3xl mb-3"></i>
+                    <p class="font-semibold mb-2">Email</p>
+                    <p class="text-gray-600 dark:text-gray-400">email@example.com</p>
+                </div>
+                
+                <!-- Contact Info 2 -->
+                <div class="text-center p-6 bg-gray-50 dark:bg-gray-800 rounded-lg">
+                    <i class="fas fa-phone text-green-500 text-3xl mb-3"></i>
+                    <p class="font-semibold mb-2">Telepon</p>
+                    <p class="text-gray-600 dark:text-gray-400">+62 812 3456 7890</p>
+                </div>
+                
+                <!-- Contact Info 3 -->
+                <div class="text-center p-6 bg-gray-50 dark:bg-gray-800 rounded-lg">
+                    <i class="fas fa-map-marker-alt text-red-500 text-3xl mb-3"></i>
+                    <p class="font-semibold mb-2">Lokasi</p>
+                    <p class="text-gray-600 dark:text-gray-400">Jakarta, Indonesia</p>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <form id="contactForm" class="bg-gray-50 dark:bg-gray-800 p-8 rounded-lg">
+                <div class="mb-6">
+                    <label class="block text-sm font-semibold mb-2">Nama</label>
+                    <input type="text" required class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 focus:outline-none focus:border-blue-500 transition" placeholder="Nama Anda">
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block text-sm font-semibold mb-2">Email</label>
+                    <input type="email" required class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 focus:outline-none focus:border-blue-500 transition" placeholder="email@example.com">
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block text-sm font-semibold mb-2">Pesan</label>
+                    <textarea required class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 focus:outline-none focus:border-blue-500 transition" rows="5" placeholder="Tulis pesan Anda..."></textarea>
+                </div>
+                
+                <button type="submit" class="w-full px-6 py-3 bg-blue-500 hover:bg-blue-600 text-white rounded-lg font-semibold transition transform hover:scale-105">
+                    Kirim Pesan
+                </button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Footer Column 1 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Portfolio</h4>
+                    <p class="text-gray-400">Solusi digital yang inovatif dan berkualitas tinggi untuk bisnis Anda.</p>
+                </div>
+                
+                <!-- Footer Column 2 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Menu</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition">Beranda</a></li>
+                        <li><a href="#about" class="hover:text-white transition">Tentang</a></li>
+                        <li><a href="#projects" class="hover:text-white transition">Proyek</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 3 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Keahlian</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Web Development</li>
+                        <li>Mobile Development</li>
+                        <li>UI/UX Design</li>
+                        <li>Backend Development</li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 4 -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Ikuti Saya</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-github"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Portfolio. Semua hak dilindungi. Dibuat dengan ❤️</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
